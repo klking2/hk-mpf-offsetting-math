@@ -1,0 +1,41 @@
+{
+  "name": "hk-mpf-offsetting-math",
+  "version": "2.0.0",
+  "description": "Zero-dependency TypeScript statutory calculation core & 26 test cases for Hong Kong MPF offsetting abolition (2025-05-01), 25-year SSA dual-track subsidies, and the 2026 468 continuous contract rule.",
+  "license": "MIT",
+  "homepage": "https://hklspcalc.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/klking2/hk-mpf-offsetting-math.git"
+  },
+  "keywords": [
+    "hong-kong",
+    "mpf",
+    "offsetting",
+    "severance-payment",
+    "long-service-payment",
+    "ssa",
+    "468-rule",
+    "hr",
+    "payroll",
+    "typescript"
+  ],
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "npm run build && python3 tests/test_golden_math_v2.py"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}
